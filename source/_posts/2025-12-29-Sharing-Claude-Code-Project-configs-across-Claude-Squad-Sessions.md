@@ -56,9 +56,11 @@ if [ "$PREV_HEAD" = "$NULL_REF" ]; then
     LOCAL_CLAUDE_DIR=".claude"
     LOCAL_SETTINGS="$LOCAL_CLAUDE_DIR/settings.local.json"
 
-    # Only proceed if we're in a worktree (not the main worktree itself)
+    # Only proceed if we're in a worktree (not the main worktree itself).
+    # A branch can commit .claude as a symlink to the main worktree's .claude,
+    # and the rm below would then delete the shared settings.
     CURRENT_DIR="$(pwd)"
-    if [ "$CURRENT_DIR" != "$MAIN_WORKTREE" ] && [ -f "$SHARED_SETTINGS" ]; then
+    if [ "$CURRENT_DIR" != "$MAIN_WORKTREE" ] && [ -f "$SHARED_SETTINGS" ] && [ ! -L "$LOCAL_CLAUDE_DIR" ]; then
         mkdir -p "$LOCAL_CLAUDE_DIR"
 
         # Remove existing file if present (not a symlink)
@@ -110,6 +112,6 @@ To verify Claude Code is actually reading from the symlink, you can add a test p
 
 ## Result
 
-All worktrees now automatically share the same Claude Code permissions. Grant a permission once in any session, and it applies everywhere. The hook is idempotent (safe to run multiple times) and non-destructive (won't overwrite existing non-symlink files without explicit removal).
+All worktrees now automatically share the same Claude Code permissions. Grant a permission once in any session, and it applies everywhere. The hook is idempotent (safe to run multiple times). It does replace a regular `settings.local.json` in the new worktree with the symlink, and it skips any branch where `.claude` is itself a symlink.
 
 One less thing to think about when spinning up parallel Claude sessions.
