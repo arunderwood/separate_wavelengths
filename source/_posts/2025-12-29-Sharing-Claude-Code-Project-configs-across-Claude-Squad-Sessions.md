@@ -1,7 +1,11 @@
 ---
 title: Sharing Claude Code Project Configs Across Claude Squad Sessions
 date: 2025-12-29 17:22:52
-tags: Claude Code, Claude Squad, Git, Worktrees
+tags:
+  - Claude Code
+  - Claude Squad
+  - Git
+  - Worktrees
 ---
 
 I've been using [Claude Code](https://docs.anthropic.com/en/docs/claude-code), Anthropic's CLI for AI-assisted coding, to help with a side project. Recently I started running multiple sessions in parallel using [claude-squad](https://github.com/smtg-ai/claude-squad), which spins up isolated instances via [git worktrees](https://git-scm.com/docs/git-worktree). It's a great workflow, but I ran into a minor annoyance.

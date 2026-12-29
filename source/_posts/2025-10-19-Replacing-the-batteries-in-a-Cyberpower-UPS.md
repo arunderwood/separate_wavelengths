@@ -1,7 +1,11 @@
 ---
 title: Replacing the batteries in a Cyberpower UPS
 date: 2025-10-19 14:38:11
-tags: UPS, Battery, Cyberpower, DIY
+tags:
+  - UPS
+  - Battery
+  - Cyberpower
+  - DIY
 ---
 
 When the batteries in my aging Cyberpower CP1500PFCLCD finally gave up the ghost, I was faced with a decision: spend nearly as much as the UPS is worth on a replacement battery pack, or find a cheaper alternative.
