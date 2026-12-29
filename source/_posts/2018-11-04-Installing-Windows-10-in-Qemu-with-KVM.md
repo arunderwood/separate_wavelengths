@@ -1,6 +1,15 @@
 ---
 title: Installing Windows 10 in Qemu with KVM
-tags: 'windows10, ubuntu, ubuntu18.04, kvm, qemu, virtio, virt-install, virsh, vm'
+tags:
+  - windows10
+  - ubuntu
+  - ubuntu18.04
+  - kvm
+  - qemu
+  - virtio
+  - virt-install
+  - virsh
+  - vm
 date: 2018-11-04 20:34:27
 ---
 

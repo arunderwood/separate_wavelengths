@@ -1,7 +1,9 @@
 ---
 title: Connecting the First Alert Zcombo Smoke Alarm to Home Assistant
 date: 2018-03-14 22:01:10
-tags: Home Assistant, Home Automation
+tags:
+  - Home Assistant
+  - Home Automation
 ---
 
 After some trial and error, I was able to connect my First Alert Zcombo Alarms to Home Assistant via a USB Aeotec Z-Stick.
@@ -24,7 +26,7 @@ The procedure to add the device back to the network is very similar.
 * While holding the the `Test` button on the alarm, slide in the battery tray.  Continue to hold the `Test` button for a few seconds, releasing after the first beep
 * Wait 10-20 seconds for the Alarm to beep a second time.  This indicates the network join has succeeded. If you hear three bursts of three tones, this is an error and you should exclude the device and try again.
 
-If you are adding multiple devices, I recommend setting a descriptive name for the device just added in the [entity registry](https://home-assistant.io/docs/configuration/entity-registry/) before adding more devices.  Without setting a custom name right away, you will end up with multiple devices with the same name which will be difficult to sort out later.
+If you are adding multiple devices, I recommend setting a descriptive name for the device just added in the [entity registry](https://www.home-assistant.io/docs/configuration/customizing-devices/) before adding more devices.  Without setting a custom name right away, you will end up with multiple devices with the same name which will be difficult to sort out later.
 
 ## Healing the network
 
