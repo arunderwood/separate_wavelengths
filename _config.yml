@@ -98,23 +98,6 @@ feed:
 sitemap:
   path: sitemap.xml
 
-
-# Lightning Minify
-## https://github.com/theme-shoka-x/hexo-lightning-minify
-## Modern, fast minification using lightningcss and minify-html
-minify:
-  html:
-    enable: true
-    exclude:
-  css:
-    enable: true
-    exclude:
-      - '*.min.css'
-  js:
-    enable: true
-    exclude:
-      - '*.min.js'
-
 # External Links
 ## https://github.com/hexojs/hexo-filter-nofollow
 nofollow:
