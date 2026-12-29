@@ -46,9 +46,9 @@ After completing the internal wiring, I routed the output leads through the side
 
 Before connecting to the UPS, I verified the voltage output from the new battery configuration:
 
-![Voltage test of new battery configuration showing 25.48V on Fluke multimeter, confirming proper assembly](5-new-cells-voltage-test.jpg)
+![Voltage test of new battery configuration showing 25.49V on Fluke multimeter, confirming proper assembly](5-new-cells-voltage-test.jpg)
 
-The meter shows 25.48V - right where it should be for a freshly assembled 24V battery pack. With voltage confirmed and polarity verified, I connected the leads to the UPS and powered it on.
+The meter shows 25.49V - right where it should be for a freshly assembled 24V battery pack. With voltage confirmed and polarity verified, I connected the leads to the UPS and powered it on.
 
 ## Results
 
